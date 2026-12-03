@@ -14,7 +14,7 @@ def move(instruction, l, start):
 
     return d
 
-def day1(line, l):
+def part1(line, l):
     count = 0
     # keep track of original position
     old = l[0]
@@ -33,9 +33,9 @@ def rearrange(line, l):
 
     return line
 
-def day2(line, l):
-    return day1(rearrange(line, l), l)
+def part2(line, l):
+    return part1(rearrange(line, l), l)
 
 line = lines[0][:-1]
-#print(day1(line, l))
-#print(day2(line, l))
+#print(part1(line, l))
+#print(part2(line, l))

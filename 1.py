@@ -18,15 +18,15 @@ def vals():
 
     return the_vals
 
-def day1():
+def part1():
     max_vals = vals()[-3:]
     p = max_vals[0]*max_vals[1]*max_vals[2]
     return p
 
-def day2():
+def part2():
     min_vals = vals()[:3]
     q = min_vals[0]*min_vals[1]*min_vals[2]
     return q
 
-#print(day1())
-#print(day2())
+#print(part1())
+#print(part2())
